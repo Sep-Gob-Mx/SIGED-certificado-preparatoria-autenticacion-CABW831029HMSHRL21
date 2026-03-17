@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-CABW831029HMSHRL21
+CABW831029HMSHRL21
